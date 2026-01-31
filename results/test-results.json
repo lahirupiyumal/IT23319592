@@ -1,0 +1,13 @@
+{
+  "executedAt": "2026-01-31T14:25:07.081Z",
+  "results": [
+    {
+      "tcId": "pos_UI_0035",
+      "name": "Sinhala output updates automatically in real-time",
+      "input": "lood of dha rings kiyannee J. R. R. Tolkien visin rachitha janapriya faentasi kathaa maalaavak. mee kathaava maedhapaevaethvennee “maedha-lookaya” kiyana kalpitha lookayaka. balavath mudhraavak vinaasha karamin lookaya raekagaeniimayi kathaavee praDhaana aramuNa. froodoo, gaendalf, araagoon vagee charitha harahaa mithurathvaya, kaepaviima saha yahapathkama jayagannaa haeti mee kathaaven pennum karayi.",
+      "expected": "ලෝඩ් ඔෆ් ද rings කියන්නේ J. R. R. Tolkien විසින් රචිත ජනප්‍රිය ෆැන්ටසි කතා මාලාවක්. මේ කතාව මැදපැවැත්වෙන්නේ “මැද-ලෝකය” කියන කල්පිත ලෝකයක. බලවත් මුද්‍රාවක් විනාශ කරමින් ලෝකය රැකගැනීමයි කතාවේ ප්‍රධාන අරමුණ. ෆ්‍රෝඩෝ, ගැන්ඩල්ෆ්, අරාගෝන් වගේ චරිත හරහා මිතුරත්වය, කැපවීම සහ යහපත්කම ජයගන්නා හැටි මේ කතාවෙන් පෙන්නුම් කරයි.",
+      "actual": "ලෝඩ් ඔෆ් ද rings කියන්නේ J. R. R. Tolkien විසින් රචිත ජනප්‍රිය ෆැන්ටසි කතා මාලාවක්. මේ කතාව මැදපැවැත්වෙන්නේ “මැද-ලෝකය” කියන කල්පිත ලෝකයක. බලවත් මුද්‍රාවක් විනාශ කරමින් ලෝකය රැකගැනීමයි කතාවේ ප්‍රධාන අරමුණ. ෆ්‍රෝඩෝ, ගැන්ඩල්ෆ්, අරාගෝන් වගේ චරිත හරහා මිතුරත්වය, කැපවීම සහ යහපත්කම ජයගන්නා හැටි මේ කතාවෙන් පෙන්නුම් කරයි.",
+      "status": "Pass"
+    }
+  ]
+}
