@@ -1,105 +1,109 @@
-🧪 Playwright Excel-Driven Test Automation Framework
-A structured and scalable test automation framework built using Playwright and Node.js, enabling automated UI and functional testing driven by Excel-based test cases.
+📘 Playwright Excel-Driven Test Automation
 
-📌 Overview
-This project demonstrates how automated tests can be dynamically executed using data stored in an Excel (.xlsx) file. The framework reads test cases from Excel, processes them via a reusable utility, and executes them using Playwright.
+This project uses Playwright with Node.js to run automated tests by reading test cases from an Excel (.xlsx) file. It is designed for UI / Functional test execution using structured Excel data.
 
-It is designed to support positive, negative, UI, and functional test scenarios in a clean and maintainable way.
+🧰 Tech Stack
 
-🛠 Technology Stack
 Node.js
-Playwright
-JavaScript (ES6)
-xlsx (Excel file processing)
 
-📂 Project Structure
+Playwright
+
+xlsx (Excel reader)
+
+JavaScript
+
+📁 Project Structure
 IT23315150/
 │
 ├── data/
-│ └── IT23319592.xlsx # Excel file containing test cases
+│   └── IT23319592.xlsx        # Test case Excel file
 │
 ├── scripts/
-│ └── readExcel.js # Utility to read and parse Excel data
+│   └── readExcel.js           # Excel reading logic
 │
 ├── tests/
-│ └── translator.spec.js # Playwright automated test cases
+│   └── translator.spec.js     # Playwright test cases
 │
 ├── playwright.config.js
 ├── package.json
 └── README.md
 
-📊 Excel Test Case Format
-Excel file must be placed inside the data/ directory
-File name and sheet name must exactly match the values used in code
-Sheet names are case-sensitive and may include spaces
 
 
 
+📊 Excel File Requirements
 
-⚙️ Setup Instructions
-1️⃣ Install dependencies
- 
+File must be placed inside the data/ folder
+
+File name must exactly match the name used in code
+(case-sensitive, no extra spaces)
+
+Sheet name must match the value used in readExcel.js
+
+Example:
+
+const filePath = path.join(__dirname, "..", "data", "IT23319592.xlsx");
+
+⚙️ Installation
 npm install
-
-2️⃣ Install Playwright browsers
- 
 npx playwright install
 
 
-▶️ Executing Tests
-Run all tests:
-
- 
+▶️ Run Tests
 npx playwright test
 
-Run tests with interactive UI:
 
- 
+Run tests with UI:
+
 npx playwright test --ui
 
+📄 View HTML Report
 
-📄 Test Report
-After execution, generate and view the HTML report:
+After test execution:
 
- 
 npx playwright show-report
 
-❗ Common Issues & Troubleshooting
-🔴 File Not Found (ENOENT)
-Cause: Excel file path or name is incorrect
-Resolution:
 
-Ensure the file exists in the data/ folder
-Verify file name, extension, and casing
- 
+❗ Common Errors & Fixes
+🔴 ENOENT: no such file or directory
+
+Cause: Excel file not found
+Fix:
+
+Check file exists in data/
+
+Verify file name and extension
+
+Ensure no extra spaces in filename
+
 ls data
 
 
-🔴 Sheet Not Found
+🔴 Sheet not found
+
 Cause: Sheet name mismatch
-Resolution:
+Fix: Match sheet name exactly (including spaces)
 
-Confirm the sheet name matches exactly (including spaces)
+const sheetName = "Test cases";
 
-🔴 No Tests Found
+🔴 No tests found
+
 Cause: Test data failed to load
-Resolution:
+Fix: Resolve Excel path or sheet issues first
 
-Fix Excel file path or sheet issues before re-running tests
 
-✅ Key Features
-Excel-driven test execution
-Modular and reusable test utilities
-Supports UI and functional testing
-Clear error handling
-HTML reporting
-Easy to extend for additional test cases
+✅ Features
 
-📈 Use Cases
-Academic test automation projects
-UI regression testing
-Data-driven functional testing
-Software quality assurance demonstrations
+Excel-based test case management
+
+Automated UI and Functional testing
+
+Clear error handling for missing files/sheets
+
+HTML test reports
 
 👤 Author
+
 Lahiru Piyumal
+
+
